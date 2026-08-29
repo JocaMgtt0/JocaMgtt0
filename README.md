@@ -89,9 +89,4 @@ a real deadline, which is a very different exercise from a class assignment.
 - Studying full stack web development
 - Deepening my product management practice, especially discovery
 
----
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JocaMgtt0&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JocaMgtt0&layout=compact&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e" alt="Top languages" height="160">
-</p>
